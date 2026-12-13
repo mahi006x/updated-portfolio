@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    scroll-padding-top: 5.5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-serif {
+    font-family: "DM Serif Display", Georgia, serif;
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #1f4d3a;
+    outline-offset: 3px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #7fc8a0;
+  }
+}
+
+/* Subtle editorial surface hairline */
+.editorial-card {
+  @apply rounded-2xl border border-[#17201B]/10 bg-white/95 transition-colors duration-300 dark:border-[#EDF2EE]/10 dark:bg-night-surface;
+}
+
+@keyframes heroRise {
+  from {
+    transform: translateY(10px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.hero-stagger {
+  animation: heroRise 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-stagger {
+    animation: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

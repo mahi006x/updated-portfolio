@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mahendra Nadipineni | Java Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mahendra Nadipineni (Nadipineni Bindu Mahendra Narahari), final-year B.Tech CSE student and Java Full Stack Developer working with Java, React, Node.js, and MongoDB."
+    />
+    <meta name="author" content="Nadipineni Bindu Mahendra Narahari" />
+    <meta name="theme-color" content="#1F4D3A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mahendra Nadipineni | Java Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Final-year B.Tech CSE student at QIS College of Engineering & Technology building full-stack web applications with Java, React, Node.js, and MongoDB."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:url" content="https://mahi006x.github.io" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mahendra Nadipineni | Java Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Final-year CSE student building full-stack web applications from database to deployment."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Typography: DM Serif Display & DM Sans (non-render-blocking) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      as="style"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- Prevent theme flash by applying persisted or system preference early -->
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (stored === "dark" || (!stored && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        } catch (_) {}
+      })();
+    </script>
+
+    <!-- Structured Data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Nadipineni Bindu Mahendra Narahari",
+        "alternateName": "Mahendra Nadipineni",
+        "jobTitle": "Java Full Stack Developer",
+        "email": "mailto:bindumahendra9966@gmail.com",
+        "url": "https://mahi006x.github.io",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Ongole",
+          "addressRegion": "Andhra Pradesh",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "QIS College of Engineering & Technology"
+        },
+        "sameAs": [
+          "https://github.com/mahi006x",
+          "https://linkedin.com/in/bindu-mahendra-narahari",
+          "https://leetcode.com/u/mahi006x",
+          "https://mahi006x.github.io"
+        ]
+      }
+    </script>
+  </head>
+  <body
+    class="bg-paper text-ink antialiased selection:bg-forest-soft selection:text-forest dark:bg-night-bg dark:text-night-text dark:selection:bg-forest dark:selection:text-night-text transition-colors duration-300"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
