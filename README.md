@@ -1,4 +1,4 @@
-# Mahendra Nadipineni — Developer Portfolio
+# Bindu Mahendra Nadipineni — Developer Portfolio
 
 A single-page developer portfolio built with React 18, Vite, Tailwind CSS, Framer Motion, and `lucide-react`.
 
